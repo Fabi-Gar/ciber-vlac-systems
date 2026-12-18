@@ -113,6 +113,9 @@
 							<div class="mega-col">
 								<h5>Distribución</h5>
 								<a href="<?php echo esc_url( vlac_page_url( 'venta-de-repuestos' ) ); ?>"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zm0 0v18M4 7.5l8 4.5 8-4.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Venta de repuestos</a>
+								<h5 style="margin-top:18px;">Educación y deporte</h5>
+								<a href="<?php echo esc_url( vlac_page_url( 'colegios' ) ); ?>"><svg class="ic" viewBox="0 0 24 24" fill="none"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Colegios</a>
+								<a href="<?php echo esc_url( vlac_page_url( 'cronometraje' ) ); ?>"><svg class="ic" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 9v4l2.5 2.5M10 2h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Cronometraje de carreras</a>
 							</div>
 						</div>
 						<div class="mega-foot">
@@ -191,6 +194,8 @@
 		<a href="<?php echo esc_url( vlac_page_url( 'clinicas-y-hospitales' ) ); ?>">Clínicas y hospitales</a><a href="<?php echo esc_url( vlac_page_url( 'veterinarias' ) ); ?>">Veterinarias</a><a href="<?php echo esc_url( vlac_page_url( 'talleres' ) ); ?>">Talleres</a>
 		<h6>Distribución</h6>
 		<a href="<?php echo esc_url( vlac_page_url( 'venta-de-repuestos' ) ); ?>">Venta de repuestos</a>
+		<h6>Educación y deporte</h6>
+		<a href="<?php echo esc_url( vlac_page_url( 'colegios' ) ); ?>">Colegios</a><a href="<?php echo esc_url( vlac_page_url( 'cronometraje' ) ); ?>">Cronometraje de carreras</a>
 	</div>
 	<a class="m-link" href="<?php echo esc_url( home_url( '/precios/' ) ); ?>">Precios</a>
 	<a class="m-link" href="<?php echo esc_url( vlac_clients_url() ); ?>">Nuestros clientes</a>

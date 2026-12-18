@@ -1209,6 +1209,75 @@ function vlac_customize_register( $wp_customize ) {
 	);
 	vlac_add_image_fields( $wp_customize, $vlo_images, 'vlac_vlo' );
 
+	$wp_customize->add_section(
+		'vlac_col',
+		array(
+			'title' => __( 'Página Colegios', 'vlac-systems' ),
+			'panel' => 'vlac_home',
+		)
+	);
+	$col_fields = array(
+		'col_eyebrow'   => array( __( 'Etiqueta superior', 'vlac-systems' ), 'Colegios', 'text' ),
+		'col_title'     => array( __( 'Título (permite HTML con <span class="accent">)', 'vlac-systems' ), 'Tu colegio <span class="accent">en orden</span>, de la inscripción a la nota', 'html' ),
+		'col_sub'       => array( __( 'Subtítulo', 'vlac-systems' ), 'Alumnos, colegiaturas, cobros, asistencia y tareas en un solo sistema. Los encargados pagan en caja, en el banco o en línea, y cada alumno entra a su propio portal educativo.', 'textarea' ),
+		'col_cta_title' => array( __( 'CTA final · Título', 'vlac-systems' ), 'Empieza el próximo ciclo con todo en orden', 'text' ),
+		'col_cta_sub'   => array( __( 'CTA final · Subtítulo', 'vlac-systems' ), 'Te ayudamos a cargar tus alumnos y colegiaturas para que el primer cobro ya salga del sistema.', 'textarea' ),
+	);
+	vlac_add_fields( $wp_customize, $col_fields, 'vlac_col' );
+
+	$col_images = array(
+		'col_img_alumnos'            => __( 'Hero (monitor) y galería · Listado de alumnos — col-alumnos.png', 'vlac-systems' ),
+		'col_img_portal_tareas'      => __( 'Hero (tablet) · Portal: mis tareas — col-portal-tareas.png', 'vlac-systems' ),
+		'col_img_movil_tareas'       => __( 'Hero (teléfono) y portal · Tareas en el teléfono — col-movil-tareas.png', 'vlac-systems' ),
+		'col_img_movil_cursos'       => __( 'Portal · Cursos en el teléfono — col-movil-cursos.png', 'vlac-systems' ),
+		'col_img_ficha'              => __( 'Ficha del alumno — col-ficha-alumno.png', 'vlac-systems' ),
+		'col_img_colegiatura'        => __( 'Detalle de colegiatura — col-colegiatura-detalle.png', 'vlac-systems' ),
+		'col_img_asistencia'         => __( 'Asistencia — col-asistencia.png', 'vlac-systems' ),
+		'col_img_caja'               => __( 'Cobro de cuotas en caja — col-caja-cuotas.png', 'vlac-systems' ),
+		'col_img_banco'              => __( 'Pagos del banco — col-pagos-banco.png', 'vlac-systems' ),
+		'col_img_en_linea'           => __( 'Pagos en línea — col-pagos-en-linea.png', 'vlac-systems' ),
+		'col_img_portal_nota'        => __( 'Portal · Nota de una tarea — col-portal-nota.png', 'vlac-systems' ),
+		'col_img_portal_inscripcion' => __( 'Portal · Inscripción en línea — col-portal-inscripcion.png', 'vlac-systems' ),
+		'col_img_caja_lista'         => __( 'Galería · Colegiaturas en caja — col-caja-colegiaturas.png', 'vlac-systems' ),
+		'col_img_extras'             => __( 'Galería · Cursos extra — col-cursos-extra.png', 'vlac-systems' ),
+		'col_img_evaluaciones'       => __( 'Galería · Entregas y calificaciones — col-evaluaciones.png', 'vlac-systems' ),
+	);
+	vlac_add_image_fields( $wp_customize, $col_images, 'vlac_col' );
+
+	$wp_customize->add_section(
+		'vlac_cro',
+		array(
+			'title' => __( 'Página Cronometraje', 'vlac-systems' ),
+			'panel' => 'vlac_home',
+		)
+	);
+	$cro_fields = array(
+		'cro_eyebrow'   => array( __( 'Etiqueta superior', 'vlac-systems' ), 'Cronometraje de carreras', 'text' ),
+		'cro_title'     => array( __( 'Título (permite HTML con <span class="accent">)', 'vlac-systems' ), 'Inscripciones, <span class="accent">cronometraje</span> y resultados en vivo', 'html' ),
+		'cro_sub'       => array( __( 'Subtítulo', 'vlac-systems' ), 'Organiza tu carrera de principio a fin: vende inscripciones en tiendas y en línea, marca los tiempos con el teléfono en cada punto de control y publica los resultados al instante.', 'textarea' ),
+		'cro_cta_title' => array( __( 'CTA final · Título', 'vlac-systems' ), '¿Organizas una carrera?', 'text' ),
+		'cro_cta_sub'   => array( __( 'CTA final · Subtítulo', 'vlac-systems' ), 'Te acompañamos a configurar tu primera carrera, desde la venta de inscripciones hasta la publicación de resultados.', 'textarea' ),
+	);
+	vlac_add_fields( $wp_customize, $cro_fields, 'vlac_cro' );
+
+	$cro_images = array(
+		'cro_img_portal_inicio'     => __( 'Hero (monitor) · Portal de carreras — cro-portal-inicio.png', 'vlac-systems' ),
+		'cro_img_resultados'        => __( 'Hero (tablet) y resultados · Clasificación — cro-resultados.png', 'vlac-systems' ),
+		'cro_img_marker_meta'       => __( 'Hero (teléfono) y app · Marcaje en meta — cro-marker-meta.png', 'vlac-systems' ),
+		'cro_img_marker_carreras'   => __( 'App · Lista de carreras — cro-marker-carreras.png', 'vlac-systems' ),
+		'cro_img_marker_puntos'     => __( 'App · Puntos de control — cro-marker-puntos.png', 'vlac-systems' ),
+		'cro_img_codigos'           => __( 'Códigos por punto de inscripción — cro-codigos.png', 'vlac-systems' ),
+		'cro_img_formulario'        => __( 'Formulario de inscripción — cro-formulario.png', 'vlac-systems' ),
+		'cro_img_inscritos'         => __( 'Inscritos — cro-inscritos.png', 'vlac-systems' ),
+		'cro_img_cronometraje'      => __( 'Configuración del cronometraje — cro-cronometraje.png', 'vlac-systems' ),
+		'cro_img_portal_resultados' => __( 'Portal · Resultados públicos — cro-portal-resultados.png', 'vlac-systems' ),
+		'cro_img_portal_carrera'    => __( 'Galería · Página de la carrera — cro-portal-carrera.png', 'vlac-systems' ),
+		'cro_img_portal_corredor'   => __( 'Galería · Resultado del corredor — cro-portal-corredor.png', 'vlac-systems' ),
+		'cro_img_puntos'            => __( 'Galería · Puntos de inscripción — cro-puntos.png', 'vlac-systems' ),
+		'cro_img_venta_codigos'     => __( 'Galería · Venta de códigos — cro-venta-codigos.png', 'vlac-systems' ),
+	);
+	vlac_add_image_fields( $wp_customize, $cro_images, 'vlac_cro' );
+
 	/* ---------- Footer ---------- */
 	$wp_customize->add_section(
 		'vlac_footer',

@@ -84,6 +84,33 @@ El panel de ventas (Nueva venta → Preparación → En camino → Entregado) es
 en HTML y CSS dentro de la plantilla, no es una captura: así se ve siempre lleno y se
 adapta a móvil.
 
+## Página «Colegios»
+
+Plantilla `page-colegios.php`. Cubre alumnos y encargados, colegiaturas con sus
+cuotas, asistencia, los tres cobros (caja, reporte del banco y pagos en línea con
+boleta) y el portal educativo del alumno (tareas, notas e inscripción en línea).
+
+1. **Páginas → Añadir nueva**, título «Colegios», slug **`colegios`**
+   (el menú «Industrias → Educación y deporte» ya apunta ahí).
+2. En **Atributos de página → Plantilla** elige *Colegios*.
+3. Los textos y las imágenes se editan en **Personalizar → Contenido del sitio →
+   Página Colegios**. Cada campo de imagen dice qué archivo va (`col-*.png`).
+
+## Página «Cronometraje de carreras»
+
+Plantilla `page-cronometraje.php`. Cubre la venta de inscripciones con códigos por
+punto de inscripción, el formulario del corredor, los inscritos, la app de
+cronometraje en el teléfono (funciona sin internet), los resultados en vivo y el
+portal público de carreras.
+
+1. **Páginas → Añadir nueva**, título «Cronometraje de carreras», slug **`cronometraje`**.
+2. En **Atributos de página → Plantilla** elige *Cronometraje de carreras*.
+3. Los textos y las imágenes se editan en **Personalizar → Contenido del sitio →
+   Página Cronometraje**. Cada campo de imagen dice qué archivo va (`cro-*.png`).
+
+En las dos páginas, si prefieres no usar el Personalizador, sube los archivos a
+`assets/img/` con el mismo nombre. Mientras falten, se muestra un marcador.
+
 ## Buscador del sitio
 
 En la cabecera hay una lupa que abre el campo de búsqueda; en móvil el buscador
